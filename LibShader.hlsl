@@ -16,7 +16,7 @@ struct TriangleDrawRecord
 };
 
 // Number of Koch iterations
-static const uint maxSnowflakeRecursions = 266;
+static const uint maxSnowflakeRecursions = 3;
 
 // This node creates the triangle base for the Koch snowflake.
 [Shader("node")]
